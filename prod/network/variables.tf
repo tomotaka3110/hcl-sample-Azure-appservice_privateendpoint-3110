@@ -1,0 +1,13 @@
+variable "subscription_id" { type = string }
+variable "location" { type = string }
+variable "resource_group_name" { type = string }
+variable "vnet_name" { type = string }
+variable "address_space" { type = string }
+variable "subnet_appgw_name" { type = string }
+variable "subnet_pe_name" { type = string }
+variable "subnet_bastion_name" { type = string }
+variable "subnet_appsvc_integ_name" { type = string }
+variable "appgw_subnet_cidr" { type = string }
+variable "pe_subnet_cidr" { type = string }
+variable "bastion_subnet_cidr" { type = string }
+variable "appsvc_integ_subnet_cidr" { type = string }
